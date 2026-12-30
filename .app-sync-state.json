@@ -1,8 +1,8 @@
 {
   "cleanwall-plus-ultra": {
-    "sha": "7428bab339ef499dff8be8d32223614deabe57aa",
+    "sha": "879512325cd17920c90f37f600d8de1cf0bab5de",
     "url": null,
-    "image": "https://raw.githubusercontent.com/lprakashv/cleanwall-plus-ultra/7428bab339ef499dff8be8d32223614deabe57aa/docs/images/tv-home.jpg",
+    "image": "https://raw.githubusercontent.com/lprakashv/cleanwall-plus-ultra/879512325cd17920c90f37f600d8de1cf0bab5de/docs/images/tv-home.jpg",
     "description": "Clean Wall +Ultra is a remote-first Android TV launcher.",
     "repo": "https://github.com/lprakashv/cleanwall-plus-ultra"
   },
